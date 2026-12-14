@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Priya’s Sakhi Boutique</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="announce">Custom orders for weddings and functions. Prices shown are samples.</div>
+<header>
+  <button id="menuBtn" aria-label="Open menu">☰</button>
+  <a class="logo" href="#home" aria-label="Priya’s Sakhi Boutique home"><span class="mono">P<b>S</b></span><span class="lt"><span class="a">Priya’s Sakhi</span><span class="b">BOUTIQUE</span></span></a>
+  <nav id="nav">
+    <a href="#coconut">Coconut decoration</a>
+    <a href="#pudakalu">Pudakalu</a>
+    <a href="#bindelu">Bindelu</a>
+    <a href="#services">Addu Theralu</a>
+    <a href="#makeup">Makeup</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <input id="search" type="search" placeholder="Search items" aria-label="Search items">
+  <div class="social"><a class="fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 22v-8h3l.5-4H14V8c0-1 .5-2 2-2h2V2.500h-3c-3 0-5 2-5 5V10H7v4h3v8z"/></svg></a><a class="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a class="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M8.5 8.5c0 4 3 7 7 7l1-2-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2.500z"/></svg></a></div>
+</header>
+<div class="toran"></div>
+
+<main id="home">
+  <section id="results" aria-live="polite" hidden></section>
+  <section id="hero"></section>
+  <div class="toran bottom"></div>
+  <section><h2>Shop by category</h2><div id="cats"></div></section>
+  <div id="rows"></div>
+  <section id="services"><h2>Addu Theralu</h2><div class="grid" id="serviceList"></div></section>
+  <div id="makeupRows"></div>
+  <section><h2>Shop by occasion</h2><div id="occasions"></div></section>
+  <section><h2>The House Edit</h2><div id="edit"><a href="#coconut"><img data-id="edit-1" alt="Coconut decoration"><span>Coconut decoration</span></a><a href="#pudakalu"><img data-id="edit-2" alt="Pudakalu"><span>Pudakalu</span></a><a href="#bindelu"><img data-id="edit-3" alt="Bindelu"><span>Bindelu</span></a><a href="#makeup"><img data-id="edit-4" alt="Makeup"><span>Makeup</span></a><a href="#services"><img data-id="edit-5" alt="Addu Theralu"><span>Addu Theralu</span></a></div></section>
+  <section id="video">
+    <div class="photos"><img data-id="video" alt="Bridal makeup"><img data-id="video-2" alt="Decoration detail"></div>
+    <div><h2>Made to order for your function</h2>
+    <p>Tell us the date, colour theme and quantity. We decorate coconuts, pudakalu and bindelu to match, and we also do makeup.</p>
+    <p>See designs live from home on a video call before you decide.</p>
+    <a class="btn wa-video" target="_blank" rel="noopener">Book a video call</a>
+    <a class="btn line" href="#contact">Ask for a custom design</a></div>
+  </section>
+</main>
+
+<main id="contactPage" hidden>
+  <section class="contact">
+    <div id="chosen"></div>
+    <div>
+      <h2>Contact us to order</h2>
+      <label>Your name<input id="cName"></label>
+      <label>Function date<input id="cDate" type="date"></label>
+      <label>Message<textarea id="cMsg" rows="4"></textarea></label>
+      <button class="btn" id="send">Send on WhatsApp</button>
+      <p id="info"></p>
+      <a href="#home">Back to shop</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><a class="logo" href="#home" aria-label="Priya’s Sakhi Boutique home"><span class="mono">P<b>S</b></span><span class="lt"><span class="a">Priya’s Sakhi</span><span class="b">BOUTIQUE</span></span></a></div>
+  <div class="nl"><a href="#coconut">Coconut decoration</a><a href="#pudakalu">Pudakalu</a><a href="#bindelu">Bindelu</a><a href="#services">Addu Theralu</a></div>
+  <div class="links"><a href="#contact">Contact us</a><div class="social"><a class="fb" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 22v-8h3l.5-4H14V8c0-1 .5-2 2-2h2V2.500h-3c-3 0-5 2-5 5V10H7v4h3v8z"/></svg></a><a class="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a><a class="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path d="M8.5 8.5c0 4 3 7 7 7l1-2-2.5-1-1 1c-1.5-.5-2.5-1.5-3-3l1-1-1-2.500z"/></svg></a></div></div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
